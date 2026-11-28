@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 300" role="img" aria-labelledby="title desc">
+  <title id="title">Credit card fraud analysis star schema</title>
+  <desc id="desc">Fact transactions links to card, merchant, location, and date dimensions.</desc>
+  <rect x="0" y="0" width="740" height="300" rx="12" fill="#f7faf7"/>
+  <path d="M224 73H270M224 225H270M470 73H516M470 225H516" stroke="#b8d4bf" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="270" cy="73" r="4" fill="#79b88d"/><circle cx="270" cy="225" r="4" fill="#79b88d"/>
+  <circle cx="470" cy="73" r="4" fill="#79b88d"/><circle cx="470" cy="225" r="4" fill="#79b88d"/>
+  <g font-family="Arial, sans-serif">
+    <rect x="18" y="28" width="206" height="96" rx="8" fill="#ffffff" stroke="#dbe8dc"/>
+    <rect x="18" y="28" width="206" height="29" rx="8" fill="#e7f2e9"/>
+    <path d="M18 49H224" stroke="#e7f2e9" stroke-width="16"/>
+    <text x="32" y="48" fill="#397757" font-size="11" font-weight="700" letter-spacing="1">DIM_CARD</text>
+    <text x="32" y="76" fill="#365442" font-size="11">card_key  <tspan fill="#8fa398">PK</tspan></text>
+    <text x="32" y="98" fill="#728b77" font-size="11">card_ref</text>
+    <rect x="18" y="176" width="206" height="96" rx="8" fill="#ffffff" stroke="#dbe8dc"/>
+    <rect x="18" y="176" width="206" height="29" rx="8" fill="#e7f2e9"/>
+    <path d="M18 197H224" stroke="#e7f2e9" stroke-width="16"/>
+    <text x="32" y="196" fill="#397757" font-size="11" font-weight="700" letter-spacing="1">DIM_MERCHANT</text>
+    <text x="32" y="224" fill="#365442" font-size="11">merchant_key  <tspan fill="#8fa398">PK</tspan></text>
+    <text x="32" y="246" fill="#728b77" font-size="11">name, category</text>
+    <rect x="270" y="28" width="200" height="244" rx="8" fill="#183b30"/>
+    <rect x="270" y="28" width="200" height="39" rx="8" fill="#2b684b"/>
+    <path d="M270 57H470" stroke="#2b684b" stroke-width="20"/>
+    <text x="285" y="52" fill="#e6ffec" font-size="11" font-weight="700" letter-spacing="1">FACT_TRANSACTIONS</text>
+    <text x="285" y="89" fill="#e0f7e7" font-size="11">transaction_id  <tspan fill="#91cba4">PK</tspan></text>
+    <text x="285" y="116" fill="#b9d7c3" font-size="11">transaction_ts</text>
+    <text x="285" y="143" fill="#b9d7c3" font-size="11">amount, fraud_label</text>
+    <text x="285" y="170" fill="#b9d7c3" font-size="11">card_key  <tspan fill="#91cba4">FK</tspan></text>
+    <text x="285" y="197" fill="#b9d7c3" font-size="11">merchant_key  <tspan fill="#91cba4">FK</tspan></text>
+    <text x="285" y="224" fill="#b9d7c3" font-size="11">location_key  <tspan fill="#91cba4">FK</tspan></text>
+    <text x="285" y="251" fill="#b9d7c3" font-size="11">date_key  <tspan fill="#91cba4">FK</tspan></text>
+    <rect x="516" y="28" width="206" height="96" rx="8" fill="#ffffff" stroke="#dbe8dc"/>
+    <rect x="516" y="28" width="206" height="29" rx="8" fill="#e7f2e9"/>
+    <path d="M516 49H722" stroke="#e7f2e9" stroke-width="16"/>
+    <text x="530" y="48" fill="#397757" font-size="11" font-weight="700" letter-spacing="1">DIM_LOCATION</text>
+    <text x="530" y="76" fill="#365442" font-size="11">location_key  <tspan fill="#8fa398">PK</tspan></text>
+    <text x="530" y="98" fill="#728b77" font-size="11">country, city</text>
+    <rect x="516" y="176" width="206" height="96" rx="8" fill="#ffffff" stroke="#dbe8dc"/>
+    <rect x="516" y="176" width="206" height="29" rx="8" fill="#e7f2e9"/>
+    <path d="M516 197H722" stroke="#e7f2e9" stroke-width="16"/>
+    <text x="530" y="196" fill="#397757" font-size="11" font-weight="700" letter-spacing="1">DIM_DATE</text>
+    <text x="530" y="224" fill="#365442" font-size="11">date_key  <tspan fill="#8fa398">PK</tspan></text>
+    <text x="530" y="246" fill="#728b77" font-size="11">day, month, year</text>
+  </g>
+</svg>
